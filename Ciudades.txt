@@ -1,0 +1,24 @@
+11;101;San Jose
+11;102;Heredia
+11;103;Alajuela
+22;201;New York
+22;202;Los Angeles
+22;203;Orlando
+33;301;Ciudad de Panama
+33;302;Colon
+33;303;David
+44;401;Tokio
+44;402;Osaka
+44;403;Kioto
+55;501;Madrid
+55;502;Barcelona
+55;503;Valencia
+66;601;Berlin
+66;602;Munich
+66;603;Hamburgo
+77;701;Rio de Janeiro
+77;702;Sao Paulo
+77;703;Brasilia
+88;801;Buenos Aires
+88;802;Cordoba
+88;803;Rosario

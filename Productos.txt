@@ -1,0 +1,20 @@
+980;Neobol;cicatrizante;2300;10
+981;Tabs;desparasitante;1200;20
+982;Vacimax;vacuna;5000;15
+983;Aspirina;analgesico;800;30
+984;Fortical;suplemento;1500;25
+985;Canivet;antibiotico;2000;12
+986;Felivet;antibiotico;2200;18
+987;Petvax;vacuna;4800;10
+988;Dermacure;cicatrizante;2500;8
+989;Nutrapet;suplemento;1700;20
+990;Antiflo;desparasitante;1300;22
+991;Cardivet;suplemento;2100;14
+992;Clavamax;antibiotico;2400;16
+993;Petasol;analgesico;900;28
+994;Oticare;cicatrizante;2600;10
+995;Vitamax;suplemento;1800;19
+996;Desparmax;desparasitante;1400;21
+997;Felinex;vacuna;4900;12
+998;Canivet Plus;antibiotico;2300;17
+999;Petrelief;analgesico;950;15

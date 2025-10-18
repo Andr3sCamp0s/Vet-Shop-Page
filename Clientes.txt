@@ -1,0 +1,30 @@
+10001;Juan Perez;Barrio La Cruz;11;101;22223333;5;15000
+10002;Maria Gonzalez;Barrio Los Angeles;11;102;88887777;3;20000
+10003;Carlos Ramirez;Barrio El Carmen;11;103;22776655;0;5000
+10004;Ana Rodriguez;Urbanizacion Primavera;22;201;55664477;2;7500
+10005;Luis Fernandez;Colonia Florida;22;202;22446688;4;18000
+10006;Sofia Herrera;Residencial Bella Vista;22;203;33445566;1;9500
+10007;Jose Castro;Barrio San Martin;33;301;22331144;6;22000
+10008;Patricia Lopez;Urbanizacion La Riviera;33;302;66557799;0;1200
+10009;Andres Vargas;Residencial Los Jardines;33;303;88990011;2;4300
+10010;Ricardo Mendez;Colonia Tokio Norte;44;401;11223344;3;17500
+10011;Laura Campos;Distrito Osaka Este;44;402;99887766;1;8200
+10012;Felipe Morales;Sector Kioto Oeste;44;403;44332211;0;3600
+10013;Monica Diaz;Calle Mayor;55;501;66778899;5;14200
+10014;Gabriela Ruiz;Avenida Las Ramblas;55;502;12344321;2;18900
+10015;Daniel Soto;Barrio Central;55;503;33442211;0;3000
+10016;Fernando Arias;Urbanizacion Charlottenburg;66;601;22557799;4;15700
+10017;Natalia Vargas;Colonia Olimpica;66;602;66558822;3;9500
+10018;Julio Cespedes;Residencial HafenCity;66;603;33449977;0;2000
+10019;Diego Hernandez;Rua Copacabana;77;701;77668855;1;11600
+10020;Paola Martinez;Avenida Paulista;77;702;11225544;5;20500
+10021;Camila Jimenez;Sector Brasilia Norte;77;703;55667788;2;13400
+10022;Esteban Solis;Avenida 9 de Julio;88;801;99884411;6;24200
+10023;Andrea Morales;Barrio Nueva Cordoba;88;802;22334455;0;3200
+10024;Rodrigo Navarro;Residencial La Florida;88;803;44556677;2;8800
+10025;Manuel Castro;Barrio Escalante;11;101;11998877;1;4500
+10026;Veronica Leon;Colonia Vista Verde;22;202;88776655;3;12700
+10027;Jorge Herrera;Barrio Altamira;33;303;99887755;0;5600
+10028;Valeria Jimenez;Distrito Shinjuku;44;401;11221122;4;19300
+10029;Pablo Aguilar;Sector Gracia;55;502;77664433;5;17300
+10030;Lucia Araya;Rua Ipanema;77;701;33446655;2;9400

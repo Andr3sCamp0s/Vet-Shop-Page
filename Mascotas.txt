@@ -1,0 +1,60 @@
+10001;20001;Nana;Canino;Chihuahua;12;05;18;Hembra;Blanco;1;22;04;23
+10001;20002;Toby;Canino;Labrador;03;11;16;Macho;Dorado;0;15;08;22
+10002;20003;Misu;Felino;Siames;09;07;19;Hembra;Crema;1;05;03;23
+10002;20004;Rocky;Canino;Pastor Aleman;20;01;15;Macho;Negro;0;10;10;21
+10003;20005;Luna;Felino;Persa;25;09;20;Hembra;Gris;1;14;02;24
+10003;20006;Bruno;Canino;Boxer;18;04;17;Macho;Cafe;0;01;06;23
+10004;20007;Coco;Ave;Cotorra;10;12;21;Macho;Verde;1;22;01;24
+10004;20008;Pelusa;Felino;Angora;14;03;18;Hembra;Blanco;0;17;09;22
+10005;20009;Max;Canino;Beagle;05;08;19;Macho;Tricolor;1;20;07;24
+10005;20010;Kira;Felino;Bengali;30;10;20;Hembra;Atigrado;0;12;11;23
+10006;20011;Simba;Canino;Golden Retriever;11;06;16;Macho;Dorado;1;01;12;22
+10006;20012;Neko;Felino;Comun;01;01;21;Macho;Negro;0;09;04;24
+10007;20013;Duke;Canino;Bulldog;07;09;17;Macho;Blanco;1;28;02;23
+10007;20014;Lola;Felino;Siames;15;12;19;Hembra;Crema;0;07;05;23
+10008;20015;Tommy;Canino;Pinscher;21;08;18;Macho;Negro;1;16;07;22
+10008;20016;Mimi;Felino;Persa;09;04;20;Hembra;Gris;0;25;02;24
+10009;20017;Rex;Canino;Pastor Belga;02;02;15;Macho;Negro;1;12;03;22
+10009;20018;Kiara;Felino;Siames;22;07;21;Hembra;Blanco;0;14;08;24
+10010;20019;Zeus;Canino;Doberman;19;05;17;Macho;Negro;1;19;01;23
+10010;20020;Maya;Felino;Bengali;30;06;20;Hembra;Dorado;0;08;03;24
+10011;20021;Rocko;Canino;Dalmata;23;11;18;Macho;Blanco y Negro;1;21;06;23
+10011;20022;Tina;Felino;Comun;14;09;19;Hembra;Gris;0;15;05;24
+10012;20023;Bolt;Canino;Husky;04;03;16;Macho;Blanco y Gris;1;27;11;22
+10012;20024;Nina;Felino;Angora;11;12;21;Hembra;Negro;0;09;09;24
+10013;20025;Pipo;Ave;Canario;10;05;22;Macho;Amarillo;1;13;06;24
+10013;20026;Chispa;Canino;Terrier;17;07;18;Hembra;Cafe;0;03;02;23
+10014;20027;Molly;Felino;Siames;06;04;19;Hembra;Crema;1;28;07;23
+10014;20028;Odin;Canino;Labrador;29;08;17;Macho;Negro;0;05;12;22
+10015;20029;Sasha;Felino;Persa;02;11;20;Hembra;Blanco;1;30;01;24
+10015;20030;Taco;Canino;Chihuahua;20;02;21;Macho;Cafe;0;04;05;24
+10016;20031;Bobby;Canino;Poodle;13;06;19;Macho;Blanco;1;19;08;23
+10016;20032;Mora;Felino;Siames;27;07;20;Hembra;Gris;0;16;02;24
+10017;20033;Runa;Canino;Pastor Aleman;09;01;18;Hembra;Negro;1;11;10;23
+10017;20034;Akira;Felino;Bengali;22;03;19;Hembra;Dorado;0;07;04;24
+10018;20035;Timon;Canino;Cocker;14;10;17;Macho;Cafe;1;25;11;23
+10018;20036;Lili;Felino;Persa;05;05;20;Hembra;Blanco;0;10;10;24
+10019;20037;Rexy;Canino;Husky;01;08;18;Macho;Gris;1;12;09;23
+10019;20038;Mia;Felino;Siames;10;12;21;Hembra;Crema;0;05;03;24
+10020;20039;Max;Canino;Boxer;20;02;19;Macho;Cafe;1;18;04;23
+10020;20040;Kiki;Felino;Persa;15;07;20;Hembra;Gris;0;22;06;24
+10021;20041;Nemo;Canino;Beagle;11;06;18;Macho;Tricolor;1;01;01;23
+10021;20042;Luna2;Felino;Bengali;09;09;19;Hembra;Dorado;0;12;12;23
+10022;20043;Rocky2;Canino;Golden Retriever;05;05;17;Macho;Dorado;1;14;07;23
+10022;20044;Neko2;Felino;Comun;12;03;21;Macho;Negro;0;25;05;24
+10023;20045;Duke2;Canino;Bulldog;17;11;17;Macho;Blanco;1;02;02;23
+10023;20046;Lola2;Felino;Siames;01;01;20;Hembra;Crema;0;18;08;24
+10024;20047;Tommy2;Canino;Pinscher;22;08;18;Macho;Negro;1;05;05;23
+10024;20048;Mimi2;Felino;Persa;09;04;20;Hembra;Gris;0;15;03;24
+10025;20049;Rex2;Canino;Pastor Belga;02;02;15;Macho;Negro;1;12;03;22
+10025;20050;Kiara2;Felino;Siames;22;07;21;Hembra;Blanco;0;14;08;24
+10026;20051;Zeus2;Canino;Doberman;19;05;17;Macho;Negro;1;19;01;23
+10026;20052;Maya2;Felino;Bengali;30;06;20;Hembra;Dorado;0;08;03;24
+10027;20053;Rocko2;Canino;Dalmata;23;11;18;Macho;Blanco y Negro;1;21;06;23
+10027;20054;Tina2;Felino;Comun;14;09;19;Hembra;Gris;0;15;05;24
+10028;20055;Bolt2;Canino;Husky;04;03;16;Macho;Blanco y Gris;1;27;11;22
+10028;20056;Nina2;Felino;Angora;11;12;21;Hembra;Negro;0;09;09;24
+10029;20057;Pipo2;Ave;Canario;10;05;22;Macho;Amarillo;1;13;06;24
+10029;20058;Chispa2;Canino;Terrier;17;07;18;Hembra;Cafe;0;03;02;23
+10030;20059;Molly2;Felino;Siames;06;04;19;Hembra;Crema;1;28;07;23
+10030;20060;Odin2;Canino;Labrador;29;08;17;Macho;Negro;0;05;12;22
